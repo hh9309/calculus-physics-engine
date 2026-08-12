@@ -1,0 +1,6 @@
+{
+  "name": "Calculus Physics Engine",
+  "description": "An interactive physics simulation engine illustrating differential equations and integral calculus concepts across 5 physical systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

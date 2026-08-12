@@ -1,0 +1,38 @@
+{
+  "name": "calculus-physics-engine",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+
+  "homepage": "https://hh9309.github.io/calculus-physics-engine",
+
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+
+    "deploy": "gh-pages -d dist"
+  },
+
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.1.14",
+    "@vitejs/plugin-react": "^5.0.4",
+    "katex": "^0.17.0",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "react-markdown": "^10.1.0"
+  },
+
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/node": "^22.14.0",
+    "autoprefixer": "^10.4.21",
+    "gh-pages": "^6.3.0",
+    "tailwindcss": "^4.1.14",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.3"
+  }
+}
